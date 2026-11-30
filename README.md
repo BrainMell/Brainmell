@@ -8,9 +8,9 @@
 
 ### 🧠 About
 
-Computer Engineering student at **GCTU** building things that go deeper than the surface.  
-I care about how things work under the hood: from multi-agent orchestration layers down to low-level execution.  
-I'm really into architecturally sound code.
+Computer Engineering student at GCTU. I enjoy building stuff. Why? Because it's fun. I tend to get carried away with projects. Good for experience, bad for pretty much everything else.
+
+C# is the language I'm most familiar with, though I've had to do a lot of JavaScript stuff lately.
 
 Currently deep in: **Go · C# · local LLMs · terminal tooling · automation systems**
 
