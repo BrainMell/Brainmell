@@ -8,7 +8,7 @@
 
 ### 🧠 About
 
-Computer Engineering student at GCTU. I enjoy building stuff. Why? Because it's fun. I tend to get carried away with projects. Good for experience, bad for pretty much everything else.
+I enjoy building stuff. Why? Because it's fun. I tend to get carried away with projects. Good for experience, bad for pretty much everything else.
 
 C# is the language I'm most familiar with, though I've had to do a lot of JavaScript stuff lately.
 
